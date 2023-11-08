@@ -7,10 +7,13 @@ This Wiki may not be updated since it is a personal project
 ## Categories:
 
 1. vV
-    1. Syntax
+    1. [Syntax](https://github.com/GuiWong/vV_apha/wiki/Missing-Page)
         1. import
         1. var declaration
         1. function declaration
         1. stack operations
 1. Implementation
+    1. <a href="https://github.com/GuiWong/vV_apha/wiki/Missing-Page" style="color: red; ">Parsing</a>
+    1. runtime
+    1. 
 
