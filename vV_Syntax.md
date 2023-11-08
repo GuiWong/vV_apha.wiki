@@ -115,8 +115,7 @@ see [*Types*](https://github.com/GuiWong/vV_apha/wiki/Missing-Page)
 
 ### `[Value]`
 
- * The value of the variable. 
-
+ * The value of the variable.   
 see [*Value_Parsing*](https://github.com/GuiWong/vV_apha/wiki/Missing-Page)
 
 
@@ -130,14 +129,28 @@ see [*Value_Parsing*](https://github.com/GuiWong/vV_apha/wiki/Missing-Page)
     global public var <T> [value] name 
     var <T> [value] name
     global <T> [value] name
-    public <T> [value] name
+    public <T> [value] name    
 are equivalent
-    public global <T> [value] name
+
+    public global <T> [value] name    
 is invalid (bad order)
-    var <T> name
+
+    var <T> name    
 var is uninitialised
-    var [value] name
+
+    var [value] name    
 var type is defined from [*value*](https://github.com/GuiWong/vV_apha/wiki/Missing-Page)
+
+### Planned Feature:
+
+ * member var ( array.size )
+    * need a member_solving Operand (`:`)
+    * will need some changes in var parsing/solving (in progress)
+ * Dope Vector [*Types*](https://github.com/GuiWong/vV_apha/wiki/Missing-Page)
+    * Dope Array
+    * String Type
+        * Basic (ascii)
+        * advanced (utf-8)
 
 
 ***
