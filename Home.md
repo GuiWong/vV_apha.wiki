@@ -7,8 +7,8 @@ This Wiki may not be updated since it is a personal project
 ## Categories:
 
 1. vV
-    1. [ *Syntax* ](https://github.com/GuiWong/vV_apha/wiki/Missing-Page)
-        1. import
+    1. [ Syntax ](https://github.com/GuiWong/vV_apha/wiki/vV_Syntax#syntax)
+        1. [ Import ](https://github.com/GuiWong/vV_apha/wiki/vV_Syntax#import)
         1. var declaration
         1. function declaration
         1. stack operations
